@@ -12,8 +12,4 @@ I’m a software engineer in Cape Town and the founder of [Xiaoyao Systems](http
 
 In Guessor, some players saw a moderation rejection when their photo had actually failed to upload. Comparing browsers helped me isolate the fault and give players an accurate error message. [Read the incident write-up](https://www.linkedin.com/posts/bulela_softwareengineering-debugging-buildinpublic-activity-7494051631689285632-Oh-z) or [explore the product case study](https://bulelatshulisi.com/work/guessor).
 
-## Public code
-
-The [Background Remover API](https://github.com/bulelatshulisi/background-remover-backend/blob/main/main.py) processes individual images and batches with a pretrained model. Its [React client](https://github.com/bulelatshulisi/background-remover-frontend/blob/main/src/App.jsx) handles previews, file selection and batch ZIP downloads.
-
 [Portfolio](https://bulelatshulisi.com/) · [LinkedIn](https://www.linkedin.com/in/bulela/) · [Xiaoyao Systems](https://xiaoyaosystems.com/)
